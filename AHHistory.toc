@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: AH History
+## Notes: Enregistre l'historique des prix de l'hôtel des ventes pour une liste d'objets (scan manuel).
+## Author: Mathieu
+## Version: 0.4
+## SavedVariables: AHHistoryDB
+
+libs\LibStub\LibStub.lua
+libs\LibAHTab.xml
+
+AHHistory.lua
+AHHistoryUI.lua
